@@ -13,7 +13,7 @@
       "greeting": "Hello, I am",
       "name": "Aram Filali",
       "title": "Software Engineering Student",
-      "description": "Software Engineering student specializing in Full-Stack development and artificial intelligence, seeking a work-study program (alternance) for September 2026 in software engineering. Passionate about modern architectures, generative AI integration, and SaaS platform development.",
+      "description": "Second-year Software Engineering student at ISIMM, ranked 3rd out of 149 in my bachelor's final year. I have completed three software development internships in France and built personal AI projects involving RAG and LLM agents. I plan to continue my engineering studies in France in 2027.",
       "location": "Monastir, Tunisia",
       "contactMe": "Contact me",
       "linkedIn": "My CV"
@@ -24,9 +24,9 @@
       "bioDescription": "Show my information",
       "fullName": "Full Name: Aram Filali",
       "location": "Location: Monastir, Tunisia",
-      "status": "Status: Software Engineering Student (ISIMM 2025-Present)",
-      "background": "Background: BS Software Engineering (ISIMa 2022-2025)",
-      "availability": "Status: Available for work-study (alternance) opportunities",
+      "status": "Status: Second-Year Software Engineering Student (ISIMM, 2025-Present)",
+      "background": "Background: BSc in Computer Science (Software Engineering and Information Systems), ISIMA (2022-2025), graduated with highest honors (3rd/149)",
+      "availability": "Status: Open to software engineering opportunities",
       "skillsFetch": "View tech stack",
       "skillsLabel": "$ skills --tech-stack",
       "skillsDescription": "See my skills",
@@ -126,20 +126,45 @@
         "description": "SaaS platform transforming customer feedback into actionable insights via NLP, automating sentiment analysis and trend extraction without manual effort."
       }
     ],
-    "experienceData": {
-      "title": "Full-Stack Developer",
-      "company": "ONRTECH - Estatias Multi-Tenant SaaS Site Generator",
-      "location": "France, Remote",
-      "dateRange": "Jan 2025 - May 2025",
-      "description": "Engineered a SaaS platform that lets property managers launch booking websites instantly, handling payments, bookings, and calendar syncing automatically, while saving hosts 15-30% on OTA commissions.",
-      "achievements": [
-        "Architected 9 NestJS microservices (API Gateway, Site Generator, Booking ..) coordinating core platform features",
-        "Built dynamic website generator using EJS templates + Next.js that deploys customized sites on-demand with automatic port allocation and lifecycle management",
-        "Implemented AI-powered SEO module generating property descriptions 10x faster, integrated with real-time calendar synchronization",
-        "Deployed Stripe Connect infrastructure enabling automatic payment processing and revenue distribution to hosts with full financial tracking",
-        "Built secure multi-tenant authentication (JWT + Firebase) with role-based access controls ensuring property isolation and data security"
-      ]
-    },
+    "experienceData": [
+      {
+        "title": "Back-End Developer Intern",
+        "company": "EchoParrot - WhatsApp Microservice (ONRTECH)",
+        "location": "France, Remote",
+        "dateRange": "Jun - Aug 2026",
+        "description": "Developed a Go service connecting the EchoParrot platform to WhatsApp, with parallel multi-account support and each customer's data isolated in its own Docker container.",
+        "achievements": [
+          "Integrated OpenAI-powered automatic replies that use conversation history to maintain coherent responses",
+          "Implemented message rate control and signed security notifications, and fixed a timing issue in media reception"
+        ],
+        "technologies": ["Go", "Docker", "WhatsApp", "OpenAI"]
+      },
+      {
+        "title": "Full-Stack Developer Intern",
+        "company": "O2C - Carbon and Financial Accounting SaaS Platform",
+        "location": "France, Remote",
+        "dateRange": "Jun - Aug 2026",
+        "description": "Built a bank-reconciliation module to import varied CSV formats, clean data, and automatically match transactions by amount, date, and counterparty using Django REST and PostgreSQL.",
+        "achievements": [
+          "Created React and Tailwind interfaces with drag-and-drop import and Zod-validated forms",
+          "Consolidated 25+ React components and a Python package into shared libraries for two platforms, with unit tests, logging, and GitLab CI/CD pipelines"
+        ],
+        "technologies": ["Django REST", "Python", "PostgreSQL", "React", "Tailwind CSS", "Zod", "GitLab CI/CD"]
+      },
+      {
+        "title": "Full-Stack Developer Intern",
+        "company": "Estatias - Direct Booking SaaS for Hosts (ONRTECH)",
+        "location": "France, Remote",
+        "dateRange": "Feb - May 2025",
+        "description": "Contributed to a direct-booking SaaS platform for hosts, automating property websites, payments, marketing content, and calendar synchronization.",
+        "achievements": [
+          "Designed a 10-service NestJS architecture behind a single API Gateway, with MongoDB, Firebase/JWT authentication, and role-based permissions",
+          "Generated each host's Next.js website from templates and integrated Stripe Connect payments, commissions, and webhooks",
+          "Generated structured, validated marketing listings with Gemini and synchronized calendars with temporary suspension after repeated failures"
+        ],
+        "technologies": ["NestJS", "MongoDB", "Firebase", "JWT", "Next.js", "Stripe Connect", "Gemini"]
+      }
+    ],
     "projectsDetails": [
       {
         "id": 0,
@@ -214,7 +239,7 @@
       "greeting": "Bonjour, je suis",
       "name": "Aram FILALI",
       "title": "Étudiante Ingénieure en Génie Logiciel",
-      "description": "Étudiante ingénieure spécialisée en développement Full-Stack et intelligence artificielle, à la recherche d'une alternance pour la rentrée septembre 2026 en développement logiciel. Passionnée par les architectures modernes, l'intégration d'IA générative et le développement de plateformes SaaS.",
+      "description": "Étudiante en deuxième année de génie logiciel à l'ISIMM, classée 3e sur 149 en dernière année de licence. J'ai réalisé trois stages en développement logiciel au sein d'entreprises françaises et conçu des projets personnels en IA, notamment autour du RAG et des agents LLM. Je souhaite poursuivre mes études en cycle ingénieur en France en 2027.",
       "location": "Monastir, Tunisie",
       "contactMe": "Me contacter",
       "linkedIn": "Mon CV"
@@ -225,9 +250,9 @@
       "bioDescription": "Afficher mes informations",
       "fullName": "Nom Complet: FILALI Aram",
       "location": "Localisation: Monastir, Tunisie",
-      "status": "Statut: Étudiante Ingénieure en Génie Logiciel (ISIMM 2025-Présent)",
-      "background": "Formation: Génie Logiciel et Systèmes d'information (ISIMa 2022-2025)",
-      "availability": "Statut: Disponible pour des opportunités d'alternance",
+      "status": "Statut: Étudiante en 2e année de Génie Logiciel (ISIMM, 2025-présent)",
+      "background": "Formation: Licence en Informatique, parcours Génie Logiciel et SI, ISIMA (2022-2025), mention Très Bien (3e/149)",
+      "availability": "Statut: Ouverte aux opportunités en développement logiciel",
       "skillsFetch": "Voir la pile technologique",
       "skillsLabel": "$ skills --tech-stack",
       "skillsDescription": "Voir mes compétences",
@@ -327,20 +352,45 @@
         "description": "Plateforme SaaS transformant les retours clients en insights exploitables via NLP, automatisant l'analyse de sentiment et l'extraction de tendances sans intervention manuelle."
       }
     ],
-    "experienceData": {
-      "title": "Développeur Full-Stack",
-      "company": "ONRTECH - Générateur SaaS Multi-Locataires Estatias",
-      "location": "France, Télétravail",
-      "dateRange": "Jan 2025 - Mai 2025",
-      "description": "Conçu une plateforme SaaS permettant aux gestionnaires de propriétés de lancer des sites de réservation instantanément, automatisant les paiements, les réservations et la synchronisation calendaire, tout en réduisant les commissions OTA de 15-30% pour les hôtes.",
-      "achievements": [
-        "Architecture de 9 microservices NestJS (Passerelle API, Générateur de sites, Réservation ..) coordonnant les fonctionnalités principales",
-        "Création d'un générateur de sites dynamiques utilisant les templates EJS + Next.js déployant des sites personnalisés à la demande avec allocation de port automatique",
-        "Implémentation d'un module SEO alimenté par l'IA générant les descriptions de propriétés 10x plus rapidement, intégré avec la synchronisation calendaire en temps réel",
-        "Déploiement de l'infrastructure Stripe Connect permettant le traitement automatique des paiements et la distribution des revenus aux hôtes",
-        "Construction d'une authentification multi-locataire sécurisée (JWT + Firebase) avec contrôles d'accès basés sur les rôles garantissant l'isolation des propriétés"
-      ]
-    },
+    "experienceData": [
+      {
+        "title": "Développeuse Back-End (stage)",
+        "company": "EchoParrot - Microservice WhatsApp (ONRTECH)",
+        "location": "France, à distance",
+        "dateRange": "Juin - Août 2026",
+        "description": "Développement en Go d'un service reliant la plateforme EchoParrot à WhatsApp, avec gestion parallèle de plusieurs comptes et isolation de chaque client dans son propre conteneur Docker.",
+        "achievements": [
+          "Intégration de réponses automatiques basées sur OpenAI et conservation de l'historique pour assurer la cohérence des conversations",
+          "Mise en place du contrôle de la fréquence d'envoi et de notifications signées, et correction d'un problème de timing lors de la réception des médias"
+        ],
+        "technologies": ["Go", "Docker", "WhatsApp", "OpenAI"]
+      },
+      {
+        "title": "Développeuse Full-Stack (stage)",
+        "company": "O2C - Plateforme SaaS de comptabilité carbone et financière",
+        "location": "France, à distance",
+        "dateRange": "Juin - Août 2026",
+        "description": "Développement d'un module de rapprochement bancaire avec import de fichiers CSV variés, nettoyage et rapprochement automatique des transactions par montant, date et contrepartie, avec Django REST et PostgreSQL.",
+        "achievements": [
+          "Création d'interfaces React et Tailwind avec import par glisser-déposer et formulaires validés avec Zod",
+          "Regroupement de plus de 25 composants React et d'un package Python en bibliothèques partagées entre deux plateformes, avec tests unitaires, logs et pipelines GitLab CI/CD"
+        ],
+        "technologies": ["Django REST", "Python", "PostgreSQL", "React", "Tailwind CSS", "Zod", "GitLab CI/CD"]
+      },
+      {
+        "title": "Développeuse Full-Stack (stage)",
+        "company": "Estatias - SaaS de réservation directe pour hôtes (ONRTECH)",
+        "location": "France, à distance",
+        "dateRange": "Févr. - Mai 2025",
+        "description": "Contribution à une plateforme SaaS de réservation directe pour les hôtes, automatisant la création de sites, les paiements, les contenus marketing et la synchronisation des calendriers.",
+        "achievements": [
+          "Conception d'une architecture de 10 services NestJS derrière une API Gateway unique, avec MongoDB, authentification Firebase/JWT et droits par rôle",
+          "Génération du site Next.js de chaque hôte à partir de modèles et intégration des paiements Stripe Connect, commissions et webhooks",
+          "Génération de fiches marketing structurées et vérifiées avec Gemini et synchronisation des calendriers avec suspension temporaire après plusieurs échecs"
+        ],
+        "technologies": ["NestJS", "MongoDB", "Firebase", "JWT", "Next.js", "Stripe Connect", "Gemini"]
+      }
+    ],
     "projectsDetails": [
       {
         "id": 0,

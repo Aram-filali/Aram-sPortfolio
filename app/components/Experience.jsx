@@ -5,32 +5,10 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "motion/react"
 import { useTranslation } from "@/app/hooks/useTranslation";
 
-const experienceData = [
-    {
-        id: 1,
-        logo: '/logos/onrtech.png',
-        title: 'Full-Stack Developer',
-        company: 'ONRTECH - Estatias Multi-Tenant SaaS Site Generator',
-        location: 'France, Remote',
-        dateRange: 'Jan 2025 - May 2025',
-        description: 'Engineered a SaaS platform that lets property managers launch booking websites instantly handling payments, bookings, and calendar syncing automatically, while saving hosts 15-30% on OTA commissions.',
-        achievements: [
-            'Architected 9 NestJS microservices (API Gateway, Site Generator, Booking ..) coordinating core platform features',
-            'Built dynamic website generator using EJS templates + Next.js that deploys customized sites on-demand with automatic port allocation and lifecycle management',
-            'Implemented AI-powered SEO module generating property descriptions 10x faster, integrated with real-time calendar synchronization',
-            'Deployed Stripe Connect infrastructure enabling automatic payment processing and revenue distribution to hosts with full financial tracking',
-            'Built secure multi-tenant authentication (JWT + Firebase) with role-based access controls ensuring property isolation and data security'
-        ],
-        technologies: [
-            'NestJS', 'TypeScript', 'Next.js', 'React', 'Tailwind CSS', 'Microservices Architecture', 'EJS Templates', 'Stripe Connect', 'MongoDB', 'Mongoose', 'JWT Authentication', 'API Gateway Pattern', 'MongoDB', 'Mongoose', 'Firebase', 'SMTP', 'Git', 'Github', 'Vercel'
-        ]
-    }
-];
-
 const Experience = ({ isDarkMode }) => {
     const { t } = useTranslation();
     const [expandedItems, setExpandedItems] = useState({});
-    const achievementsData = t('experienceData.achievements');
+    const experienceData = t('experienceData');
 
     const toggleExpand = (id) => {
         setExpandedItems(prev => ({
@@ -68,7 +46,7 @@ const Experience = ({ isDarkMode }) => {
                 <div className='space-y-8'>
                     {experienceData.map((exp, index) => (
                         <motion.div
-                            key={exp.id}
+                            key={index}
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5, delay: index * 0.1 }}
@@ -122,12 +100,12 @@ const Experience = ({ isDarkMode }) => {
 
                                 {/* Description */}
                                 <p className='text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4'>
-                                    {t('experienceData') ? t('experienceData').description : exp.description}
+                                    {exp.description}
                                 </p>
 
                                 {/* Expanded Achievements - Shows BEFORE button when expanded */}
                                 <AnimatePresence>
-                                    {expandedItems[exp.id] && (
+                                    {expandedItems[index] && (
                                         <motion.div
                                             initial={{ height: 0, opacity: 0 }}
                                             animate={{ height: 'auto', opacity: 1 }}
@@ -138,7 +116,7 @@ const Experience = ({ isDarkMode }) => {
                                             <div className='mb-5'>
                                                 <h4 className='text-sm font-bold text-gray-800 dark:text-gray-200 mb-3'>{t('experience.keyAchievements')}</h4>
                                                 <div className='space-y-2'>
-                                                    {achievementsData.map((achievement, idx) => (
+                                                    {exp.achievements.map((achievement, idx) => (
                                                         <div key={idx} className='flex items-start gap-2 text-sm text-gray-600 dark:text-gray-300'>
                                                             <span className='text-cyan-600 dark:text-cyan-400 font-bold flex-shrink-0 mt-0.5'>&gt;</span>
                                                             <span>{achievement}</span>
@@ -153,10 +131,10 @@ const Experience = ({ isDarkMode }) => {
                                 {/* Show/Hide Key Achievements Button */}
                                 <div className='flex justify-center mb-5'>
                                     <button
-                                        onClick={() => toggleExpand(exp.id)}
+                                        onClick={() => toggleExpand(index)}
                                         className='px-6 py-2.5 bg-[#1a365d] hover:bg-[#234681] dark:bg-cyan-600 dark:hover:bg-cyan-500 text-white text-sm font-medium rounded-full transition-all duration-200 hover:shadow-lg'
                                     >
-                                        {expandedItems[exp.id] ? t('experience.hideKeyAchievements') : t('experience.showKeyAchievements')}
+                                        {expandedItems[index] ? t('experience.hideKeyAchievements') : t('experience.showKeyAchievements')}
                                     </button>
                                 </div>
 
